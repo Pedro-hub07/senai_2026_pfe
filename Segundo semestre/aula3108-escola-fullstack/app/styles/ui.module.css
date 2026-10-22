@@ -261,6 +261,38 @@
   color: var(--red-glow);
 }
 
+/* Botões e campos da edição de notas */
+
+.actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.actions .buttonPrimary,
+.actions .buttonSecondary {
+  padding: 8px 14px;
+  font-size: 0.82rem;
+}
+
+.inputNota {
+  width: 70px;
+  background: var(--bg-void);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  padding: 8px 10px;
+  color: var(--text-primary);
+  font-family: var(--font-body), sans-serif;
+  font-size: 0.9rem;
+  text-align: center;
+  transition: border-color 0.15s ease;
+}
+
+.inputNota:focus {
+  border-color: var(--red-bright);
+  outline: none;
+}
+
 /* Summary stat row */
 
 .statRow {
